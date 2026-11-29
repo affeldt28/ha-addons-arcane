@@ -9,7 +9,6 @@
 	],
 	"dependencyDashboard": true,
 	"branchPrefix": "renovate/",
-	"prConcurrentLimit": 1,
 	"rebaseWhen": "behind-base-branch",
 	"automerge": true,
 	"automergeType": "pr",
