@@ -2,6 +2,10 @@
 
 [Official Arcane changelog](https://github.com/getarcaneapp/arcane/releases) · [Add-on releases](https://github.com/affeldt28/ha-addons-arcane/releases)
 
+## 3.2.0-1
+
+- Update Arcane from v3.0.1 to v3.2.0.
+
 ## 3.0.1-4
 
 - Save migrated URL, token and transport in the new Home Assistant Configuration fields and remove legacy fields after a successful save. Retry failed saves on restart.
