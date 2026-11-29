@@ -7,7 +7,9 @@
 		"pip_requirements",
 		"custom.regex"
 	],
-	"dependencyDashboard": true,
+	"dependencyDashboard": {
+		"enabled": true
+	},
 	"branchPrefix": "renovate/",
 	"rebaseWhen": "behind-base-branch",
 	"automerge": true,
