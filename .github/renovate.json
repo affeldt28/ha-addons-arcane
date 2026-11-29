@@ -14,8 +14,7 @@
 	"rebaseWhen": "behind-base-branch",
 	"automerge": true,
 	"automergeType": "pr",
-	"automergeStrategy": "squash",
-	"platformAutomerge": false,
+	"platformAutomerge": true,
 	"packageRules": [
 		{
 			"description": "Update upstream image and package versions together; reset packaging revision to 1.",
