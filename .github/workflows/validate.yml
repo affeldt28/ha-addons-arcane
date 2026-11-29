@@ -53,9 +53,7 @@ jobs:
 
       - name: ✅ Validate Renovate configuration
         if: matrix.arch == 'amd64'
-        # Keep this version aligned with the schema in .github/renovate.json.
-        # 44.232.0 introduced dashboard objects before the hosted app supported them.
-        run: npx --yes --package renovate@44.231.0 renovate-config-validator --strict .github/renovate.json
+        run: npx --yes --package renovate -- renovate-config-validator --strict --no-global .github/renovate.json
 
       - name: 🔑 Authenticate to GitHub Container Registry
         uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0

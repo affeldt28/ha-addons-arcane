@@ -1,5 +1,5 @@
 {
-	"$schema": "https://cdn.jsdelivr.net/npm/renovate@44.231.0/renovate-schema.json",
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": ["config:recommended", "helpers:pinGitHubActionDigests"],
 	"enabledManagers": [
 		"dockerfile",
