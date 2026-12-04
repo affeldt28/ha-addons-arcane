@@ -6,7 +6,7 @@ ARG TARGETARCH
 COPY migration /src
 RUN go test /src/save.go /src/save_test.go
 RUN CGO_ENABLED=0 GOOS=linux GOARCH=${TARGETARCH} go build -o /migration-save /src/save.go
-FROM busybox:1.37.0-musl AS migration-shell
+FROM busybox:1.38.0-musl AS migration-shell
 FROM ${BUILD_FROM}
 COPY --from=migration-shell /bin/busybox /usr/local/bin/busybox
 COPY --from=migration-builder /migration-save /usr/local/bin/migration-save
