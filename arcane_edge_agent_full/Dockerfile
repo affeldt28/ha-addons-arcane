@@ -1,6 +1,6 @@
 # Supervisor adds Home Assistant labels from config.yaml at build time.
 # Preserve the official runtime; a static shell maps legacy UI option names.
-ARG BUILD_FROM=getarcaneapp/agent:v3.2.0
+ARG BUILD_FROM=getarcaneapp/agent:v3.2.1
 FROM --platform=$BUILDPLATFORM golang:1.27-trixie AS migration-builder
 ARG TARGETARCH
 COPY migration /src
